@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects and skills | Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo1">hvoon</div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">&#9776;</button>
+  <nav id="nav"><ul>
+    <li><a href="index.html" aria-current="page">home</a></li>
+    <li><a href="aboutme.html">about me</a></li>
+    <li><a href="hobbies.html">hobbies</a></li>
+    <li><a href="projects.html">proj/skill</a></li>
+    <li><a href="Gallery.html">Photo Gallery</a></li>
+    <li><a href="resources.html">resources</a></li>
+  </ul></nav>
+</header>
+<main>
+  <div class="proj-page-header">
+    <h1>Projects &amp; Skills</h1>
+    <p>A collection of things I've built, designed, and experimented with across web development, software, and systems.</p>
+  </div>
+
+  <div class="proj-split-layout">
+    <!-- Left Column: Your Existing Vue Project Gallery -->
+    <section id="gallery" class="panel proj-gallery-card" aria-label="Picture gallery">
+      <div class="card-header-row">
+        <h2>Featured Projects</h2>
+        <span class="slide-counter" v-if="photos.length">{{ index + 1 }} / {{ photos.length }}</span>
+      </div>
+
+      <div class="gallery proj-gallery-grid" v-if="photos.length">
+        <button @click="prev" aria-label="Previous picture">&#8249;</button>
+        <figure>
+          <div class="proj-img-wrap">
+            <img :src="current.src" :alt="current.caption">
+          </div>
+          <figcaption class="proj-caption">{{ current.caption }}</figcaption>
+        </figure>
+        <button @click="next" aria-label="Next picture">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- Right Column: Technical Skills Card -->
+    <aside class="panel proj-skills-card" aria-label="Technical skills">
+      <h2>Technical Skills</h2>
+      <p class="skills-sub">Tools &amp; technologies I work with:</p>
+
+      <div class="skill-group">
+        <h3><i class="fa-solid fa-code"></i> Web &amp; Frontend</h3>
+        <div class="skill-tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Vue.js</span>
+          <span>Figma</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3><i class="fa-solid fa-laptop-code"></i> Software &amp; Backend</h3>
+        <div class="skill-tags">
+          <span>Python</span>
+          <span>C# / .NET MAUI</span>
+          <span>MySQL</span>
+          <span>Firebase</span>
+          <span>Git &amp; GitHub</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3><i class="fa-solid fa-shield-halved"></i> Systems &amp; Security</h3>
+        <div class="skill-tags">
+          <span>Linux (Ubuntu / Kali)</span>
+          <span>Cisco Packet Tracer</span>
+          <span>Arduino IDE</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/angelica-contillo-26aba7377/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.facebook.com/angelica.contillo.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="https://github.com/angelicacontillo5-source" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Ange.</p>
+            <a href="resources.html">Resources</a>
+        </div>
+
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

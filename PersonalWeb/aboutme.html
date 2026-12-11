@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About me | Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="abm.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo1">hvoon</div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">&#9776;</button>
+  <nav id="nav"><ul>
+    <li><a href="index.html" aria-current="page">home</a></li>
+    <li><a href="aboutme.html">about me</a></li>
+    <li><a href="hobbies.html">hobbies</a></li>
+    <li><a href="projects.html">proj/skill</a></li>
+    <li><a href="Gallery.html">Photo Gallery</a></li>
+    <li><a href="resources.html">resources</a></li>
+  </ul></nav>
+</header>
+<main>
+
+<div class="education-timeline">
+<h1 style="margin-left: -15rem;margin-top: -2rem;margin-bottom: 2rem;">My Education</h1>
+    <!-- EDUCATION 1 -->
+    <div class="education-item left">
+        <div class="education-image">
+            <img src="images/apc.jpg" alt="College">
+        </div>
+
+        <div class="education-card">
+            <span class="education-date">2025 - Present</span>
+            <h3>College Degree</h3>
+            <h4>Computer Science Specialized in Cybersecurity and Forensic</h4>
+            <h5>Asia Pacific College</h5>
+
+            <p>
+                Currently studying Computer Science, focusing on
+                Computer Security, programming, and technology.
+            </p>
+
+            <div class="education-achievements">
+                <strong>Key Highlights:</strong>
+                <ul>
+                    <li>Software Development and Cybersecurity</li>
+                    <li>Programming and Database Management</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDUCATION 2 -->
+    <div class="education-item right">
+        <div class="education-image">
+            <img src="images/sti.jpg" alt="Senior High School">
+        </div>
+
+        <div class="education-card">
+            <span class="education-date">2023 - 2025</span>
+            <h3>Senior High School</h3>
+            <h4>IT in Mobile and Web Develoment</h4>
+            <h5>STI College Global</h5>
+
+            <p>
+                Completed senior high school with a 
+                happy heart and met the best sisters.
+            </p>
+
+            <div class="education-achievements">
+                <strong>Key Highlights:</strong>
+                <ul>
+                    <li>ITMAWD Strand</li>
+                    <li>Research and Academic Activities</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDUCATION 3 -->
+    <div class="education-item left">
+        <div class="education-image">
+            <img src="images/sv.jpg" alt="Junior High School">
+        </div>
+
+        <div class="education-card">
+            <span class="education-date">2019 - 2013</span>
+            <h3>Junior High School</h3>
+            <h4>Signal Village National Highschool</h4>
+           
+
+            <p>
+                Where you will meet a lot of people
+                that will make you realize a lot of things
+                that sometime will change all of you
+            </p>
+
+            <div class="education-achievements">
+                <strong>Key Highlights:</strong>
+                <ul>
+                    <li>Graduated</li>
+                   
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</div>
+<section id="guestbook" class="panel" aria-label="Guestbook">
+  <h2>Guestbook</h2>
+  <div class="gb">
+    <div class="field">
+      <label for="gname">Name</label>
+      <input id="gname" v-model.trim="name" maxlength="40">
+    </div>
+    <div class="field">
+      <label for="gmsg">Message</label>
+      <textarea id="gmsg" v-model.trim="message" rows="3" maxlength="300"></textarea>
+    </div>
+    <div class="field">
+      <label for="grate">How do you like the site?</label>
+      <select id="grate" v-model.number="rating"><option value="5">5 - Loved it</option><option value="4">4 - Good</option><option value="3">3 - Okay</option><option value="2">2 - Needs work</option><option value="1">1 - Not for me</option></select></div>
+    <p class="error" v-if="error">{{ error }}</p>
+    <button class="btn" @click="add">Sign guestbook</button>
+    <ul class="entries">
+      <li v-for="(e, i) in entries" :key="e.id"><strong>{{ e.name }}</strong> ({{ e.rating }}/5)<br>{{ e.message }}
+        <button class="link-btn" @click="remove(i)">Delete</button></li>
+    </ul>
+    <p v-if="!entries.length">No entries yet. Be the first to sign.</p>
+  </div>
+  
+</section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/angelica-contillo-26aba7377/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.facebook.com/angelica.contillo.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="https://github.com/angelicacontillo5-source" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Ange.</p>
+            <a href="resources.html">Resources</a>
+        </div>
+
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

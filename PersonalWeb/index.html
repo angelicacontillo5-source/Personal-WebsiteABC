@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Personal Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo1">hvoon</div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">&#9776;</button>
+  <nav id="nav"><ul>
+    <li><a href="index.html" aria-current="page">home</a></li>
+    <li><a href="aboutme.html">about me</a></li>
+    <li><a href="hobbies.html">hobbies</a></li>
+    <li><a href="projects.html">proj/skill</a></li>
+    <li><a href="Gallery.html">Photo Gallery</a></li>
+    <li><a href="resources.html">resources</a></li>
+  </ul></nav>
+</header>
+<main>
+  <section class="hero home-hero">
+    <div class="photo-frame home-photo-frame">
+      <img src="images/met.jpg" alt="Portrait of Angelica Contillo" width="320" height="240">
+      
+    </div>
+
+    <div class="info home-info">
+      <h1><span id="greeting-language">Hi</span>!<br>I'm Angelica Contillo</h1>
+      <span class="role-pill">Computer Science Student &amp; Web Developer</span>
+      <p class="bio-text">I like building simple, useful things for the web. and exploring photography along the way.</p>
+      <p id="greeting" class="dynamic-greeting"></p>
+
+      <div class="hero-actions">
+        <a href="aboutme.html" class="btn-primary">Let's connect</a>
+        <a href="projects.html" class="btn-secondary">View my work</a>
+        <div class="hero-socials">
+          <a href="https://github.com/angelicacontillo5-source" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/angelica-contillo-26aba7377/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://www.facebook.com/angelica.contillo.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="nav-cards" aria-label="Quick links">
+    <a class="nav-card" href="aboutme.html">
+      <div class="card-icon">
+        <i class="fa-regular fa-user"></i>
+      </div>
+      <div class="card-text">
+        <h3>About me</h3>
+        <p>Background, education</p>
+      </div>
+    </a>
+
+    <a class="nav-card" href="hobbies.html">
+      <div class="card-icon">
+        <i class="fa-solid fa-camera-retro"></i>
+      </div>
+      <div class="card-text">
+        <h3>Hobbies</h3>
+        <p>Interests</p>
+      </div>
+    </a>
+
+    <a class="nav-card" href="projects.html">
+      <div class="card-icon">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <div class="card-text">
+        <h3>Projects &amp; Skills</h3>
+        <p>Web apps, tools &amp; tech stack</p>
+      </div>
+    </a>
+  </section>
+</main>
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/angelica-contillo-26aba7377/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.facebook.com/angelica.contillo.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="https://github.com/angelicacontillo5-source" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Ange.</p>
+            <a href="resources.html">Resources</a>
+        </div>
+
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

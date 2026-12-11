@@ -1,0 +1,741 @@
+
+/* HOBBIES SECTION */
+
+.hobbies-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 20px 0;
+}
+
+/* GRID */
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* HOBBY CARD */
+
+.hobby-card {
+    background: rgba(88, 53, 70, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+
+    padding: 30px;
+    min-height: 270px;
+
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+/* HOVER CARD */
+
+.hobby-card:hover {
+    transform: translateY(-6px);
+    background: #6D4C5D;
+    border-color: #C76550;
+    box-shadow: 0 12px 30px rgba(94, 46, 94, 0.2);
+}
+
+/* ICON */
+
+.hobby-icon {
+    width: 60px;
+    height: 60px;
+
+    display: grid;
+    place-items: center;
+
+    background: rgba(199, 101, 80, 0.12);
+    border: 1px solid rgba(199, 101, 80, 0.3);
+    border-radius: 15px;
+
+    font-size: 27px;
+    margin-bottom: 18px;
+
+    transition: 0.3s ease;
+}
+
+.hobby-card:hover .hobby-icon {
+    transform: scale(1.08);
+}
+
+/* TITLE */
+
+.hobby-card h3 {
+    color: #F8F1E7;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* DESCRIPTION */
+
+.hobby-card p {
+    color: #D8C9CB;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* HIDDEN IMAGE */
+
+.hobby-image {
+    width: 100%;
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    transition:
+        height 0.5s ease,
+        opacity 0.4s ease;
+}
+
+/* IMAGE APPEARS ON HOVER */
+
+.hobby-card:hover .hobby-image,
+.hobby-card:focus-within .hobby-image {
+    height: 180px;
+    opacity: 1;
+}
+
+/* IMAGE STYLE */
+
+.hobby-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+}
+
+.hobby-card:hover .hobby-image img {
+    transform: scale(1);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .hobbies-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .hobbies-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-card {
+        padding: 25px;
+    }
+}
+
+/* TOUCHSCREEN DEVICES */
+
+@media (hover: none) {
+    .hobby-image {
+        height: 150px;
+        opacity: 1;
+    }
+
+    .hobby-image img {
+        height: 150px;
+    }
+}
+/* Palette: warm dreamy + natural. Change these first. */
+:root{
+  --paper:#F8F1E7;
+  --ink:#713F3A;
+  --sage:#B8B99A;
+  --sage-dark:#929477;
+  --olive:#7D7960;
+  --sand:#D8D4BC;
+  --peach:#F6D6B8;
+  --apricot:#F4B58D;
+  --coral:#E98B68;
+  --clay:#C76550;
+  --link:#713F3A;
+  --visited:#5f5b46;
+  --radius:22px
+}
+.topbar .logo1 {
+      font-family: 'Allura', cursive;
+      font-size: 2.5rem;
+      font-weight: 550;
+      letter-spacing: 0.04em;
+      color: #5E2E5E;
+      padding-left: 3rem;
+    }
+*{
+  box-sizing:border-box
+}
+
+html{
+  font-size:100%
+}
+body{
+  margin:0;
+  font-family:"Mulish",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.6
+}
+a{
+  color:var(--link)}a:visited{color:var(--visited)}a:hover,a:active{color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2{
+  line-height:1.2
+}
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;padding:.75rem 1.25rem;
+  border-bottom:2px solid var(--ink);
+  position:sticky;
+  top:0;
+  background:var(--paper);z-index:5
+}
+
+nav ul{
+  display:flex;
+  gap:1.25rem;
+  list-style:none;
+  margin:0;
+  padding:0
+}
+nav a{
+  color:var(--ink);
+  text-decoration:none;
+  font-weight:600;
+  padding:.25rem 0
+}
+nav a:hover,nav a[aria-current]{
+  border-bottom:3px solid var(--coral)
+}
+.menu-btn{
+  display:none;
+  font-size:1.6rem;
+  background:none;
+  border:0;
+  cursor:pointer
+}
+main{
+  max-width:65rem;
+  margin:0 auto;
+  padding:1.5rem 1.25rem
+}
+
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+  align-items:center;
+  margin-block:1rem 3rem;
+  max-width:100rem;
+  
+}
+.hero {
+    grid-template-columns: 1fr 1.3fr;
+}
+
+.info {
+    width: 100%;
+    max-width: 650px;
+}
+.hero h1 {
+    color: #704747;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.hero h1:hover {
+    background: linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        green,
+        blue,
+        indigo,
+        violet
+    );
+
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    animation: rainbow 3s linear infinite;
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0%;
+    }
+    100% {
+        background-position: 200%;
+    }
+}
+.photo-frame{
+  background:var(--ink);
+  padding: 7px;;
+
+  border-radius:var(--radius) 30px var(--radius) 26px;
+
+}
+.photo-frame img{
+  display:block;
+  width:100%;
+  height: 25rem;
+  min-height:12rem;
+  background:var(--peach);
+  border-radius:12px;
+  object-fit:cover
+}
+
+.bubbles{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-around;
+  gap:1.5rem;
+  margin-bottom:3rem;
+  margin-bottom: 25%;
+  margin-top: -1rem;
+
+}
+.bubble{
+  display:grid;
+  place-items:center;
+  width:7.5rem;
+  height:7.5rem;
+  border-radius:50%;
+  background:var(--sage);
+  color:var(--ink);
+  text-decoration:none;
+  font-weight:600;
+  text-align:center;
+  padding:.5rem;
+
+
+
+}
+.bubble:hover{
+  background:var(--apricot)
+}
+.panel{
+  background:var(--paper);
+  border:3px solid var(--ink);
+  border-radius:var(--radius);
+  padding:1.5rem;
+  margin-bottom:15rem
+}
+.plain{
+  padding-left:1.2rem
+}
+.gallery{
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  gap:1rem;
+  align-items:center;
+ 
+}
+.gallery button,.btn{
+  background:var(--sage);
+  border:3px solid var(--ink);
+  border-radius:999px;
+  font:inherit;
+  font-weight:800;
+  cursor:pointer;
+  padding:.4rem 1rem
+}
+.gallery button{
+  font-size:1.8rem;
+  line-height:1;
+  width:3rem;
+  height:3rem;
+  padding:0
+}
+.gallery button:hover,.btn:hover{
+  background:var(--sage-dark)
+}
+.gallery figure{
+  margin:0;
+  text-align:center
+}
+.gallery img{
+  width:100%;
+  max-height:26rem;
+  object-fit:cover;
+  border-radius:14px;
+  border:3px solid var(--ink)
+}
+.field{
+  display:flex;
+  flex-direction:column;
+  margin-bottom:1rem
+}
+label{
+  font-weight:600;
+  margin-bottom:.25rem
+}
+input,textarea,select{
+  font:inherit;
+  padding:.5rem;
+  border:2px solid var(--ink);
+  border-radius:10px
+}
+.error{
+  color:#9b2c1c;
+  font-weight:600
+}
+.entries{
+  list-style:none;
+  padding:0;
+  margin-top:1.5rem
+}
+.entries li{
+  background:var(--peach);
+  border-radius:14px;
+  padding:.75rem 1rem;
+  margin-bottom:.75rem
+}
+.link-btn{
+  background:none;
+  border:0;
+  color:var(--link);
+  text-decoration:underline;
+  cursor:pointer;
+  font:inherit;
+  margin-left:.5rem
+}
+table{
+  border-collapse:collapse;
+  width:100%;
+  max-width:30rem
+}
+th,td{
+  border:2px solid var(--ink);
+  padding:.5rem;
+  text-align:left
+}
+th{
+  background:var(--peach)
+}
+.footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 1rem 2rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-links a {
+    color: var(--paper);
+    font-size: 1.5rem;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--apricot);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom a {
+    color: var(--peach);
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    color: var(--apricot);
+}
+
+@media (max-width: 480px) {
+    .footer-content {
+        flex-direction: column;
+        gap: .75rem;
+    }
+}
+@media (max-width: 600px) {
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+@media (max-width:48rem){
+  .hero{
+    grid-template-columns:1fr
+  }
+  .menu-btn{
+    display:block
+  }
+  nav{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:var(--paper);
+    border-bottom:2px solid var(--ink);
+    padding:.5rem 1.25rem
+  }
+  nav.open{
+    display:block
+  }
+  nav ul{
+    flex-direction:column;
+    gap:.5rem
+  }
+  .gallery{
+    grid-template-columns:1fr 1fr;
+  }
+  .gallery figure{
+    grid-column:1/-1;
+    grid-row:1
+  }
+  .gallery button{
+    justify-self:center
+  }
+}
+
+/* Sunset background */
+.bg-scene{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none
+}
+.bg-scene svg{
+  width:100%;
+  height:100%;
+  display:block
+}
+.bg-scene .sun{
+  animation:sunset 24s ease-in-out infinite alternate
+}
+.bg-scene .glow{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:pulse 6s ease-in-out infinite
+}
+.bg-scene .dusk{
+  opacity:0;
+  animation:dusk 24s ease-in-out infinite alternate
+}
+.bg-scene .cloud{
+  animation:drift 70s linear infinite
+}
+.bg-scene .cloud.c2{
+  animation-duration:100s;
+  animation-delay:-45s
+
+}
+.bg-scene .cloud.c3{
+  animation-duration:85s;
+  animation-delay:-20s
+}
+.bg-scene .tree{
+  transform-box:fill-box;
+  transform-origin:50% 100%;
+  animation:sway 5s ease-in-out infinite alternate
+}
+.bg-scene .tree.t2{
+  animation-duration:6.5s;
+  animation-delay:-2s
+}
+.bg-scene .tree.t3{
+  animation-duration:4.5s;
+  animation-delay:-1s
+}
+.bg-scene .bird{
+  animation:fly 30s linear infinite
+}
+@keyframes sunset{
+  from{transform:translateY(0)}to{transform:translateY(340px)}
+}
+@keyframes dusk{
+  from{opacity:0}to{opacity:.4}
+}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.12);opacity:.8}}
+@keyframes drift{
+  from{transform:translateX(-400px)}to{transform:translateX(1800px)}
+}
+@keyframes sway{
+  from{transform:rotate(-2deg)}to{transform:rotate(2deg)}
+}
+@keyframes fly{
+  from{transform:translate(-100px,0)}50%{transform:translate(800px,-30px)}to{transform:translate(1800px,0)}
+}
+@media (prefers-reduced-motion:reduce){.bg-scene *{animation:none!important}}
+
+/* Keep content readable over the background */
+.panel{
+  background:rgba(248,241,231,.94)
+}
+.info{
+  background:rgba(248,241,231,.94);
+  border:3px solid var(--ink);
+  border-radius:var(--radius);
+  padding:1.5rem
+}
+.bubble{
+  border:3px solid var(--ink)
+}
+footer{
+  background:var(--paper)
+}
+/* =========================================================
+   HOBBIES PAGE REDESIGN OVERRIDES (Paste at bottom of hb.css)
+   ========================================================= */
+.hobbies-section {
+  max-width: 68rem;
+  margin: 2rem auto 8rem;
+  padding: 1rem 1.5rem;
+}
+
+.hb-page-header {
+  margin-bottom: 2.25rem;
+}
+
+.hb-page-header h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  color: var(--ink);
+  margin: 0 0 0.4rem;
+}
+
+.hb-page-header p {
+  margin: 0;
+  color: var(--olive);
+  font-size: 1rem;
+  max-width: 55ch;
+}
+
+.hobbies-grid {
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.hobby-card {
+  background: rgba(248, 241, 231, 0.94);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 22px;
+  padding: 1.65rem;
+  min-height: 235px;
+  box-shadow: 0 10px 26px rgba(113, 63, 58, 0.09);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+}
+
+.hobby-card:hover,
+.hobby-card:focus-within {
+  transform: translateY(-6px);
+  background: #FFFDF9;
+  border-color: rgba(194, 130, 107, 0.45);
+  box-shadow: 0 16px 34px rgba(113, 63, 58, 0.15);
+}
+
+.hobby-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.hobby-icon {
+  width: 3.1rem;
+  height: 3.1rem;
+  background: rgba(244, 181, 141, 0.35);
+  border: none;
+  border-radius: 14px;
+  color: #A86A54;
+  font-size: 1.3rem;
+  margin-bottom: 0;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.hobby-card:hover .hobby-icon {
+  background: #C2826B;
+  color: #FFFDF9;
+  transform: scale(1.06);
+}
+
+.peek-hint {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--olive);
+  background: rgba(235, 227, 213, 0.7);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  transition: opacity 0.25s ease;
+}
+
+.hobby-card:hover .peek-hint {
+  opacity: 0;
+}
+
+.hobby-card h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: var(--ink);
+  font-size: 1.22rem;
+  margin: 0 0 0.6rem;
+}
+
+.hobby-card p {
+  color: var(--olive);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  margin: 0 0 0.75rem;
+}
+
+.hobby-image {
+  border-radius: 14px;
+  margin-top: 0.5rem;
+}
+
+.hobby-card:hover .hobby-image,
+.hobby-card:focus-within .hobby-image {
+  height: 185px;
+  opacity: 1;
+}
+
+.hobby-image img {
+  height: 185px;
+  border-radius: 14px;
+}
+
+@media (hover: none) {
+  .peek-hint {
+    display: none;
+  }
+}
