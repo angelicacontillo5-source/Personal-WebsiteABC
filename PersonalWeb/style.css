@@ -1102,4 +1102,23 @@ footer{
     grid-column: span 1;
   }
 }
+@keyframes spinDisc {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  #vinyl-disc.is-playing {
+    animation: spinDisc 5s linear infinite;
+  }
+  #floating-player .track-btn {
+    background-color: #ffffff;
+    color: #5E2E5E;
+    border: 1px solid #d9b8d9;
+    transition: all 0.2s ease;
+  }
+  #floating-player .track-btn:hover,
+  #floating-player .track-btn.active {
+    background-color: #5E2E5E;
+    color: #ffffff;
+    border-color: #5E2E5E;
+  }
 
